@@ -11,7 +11,7 @@ This is a simple Machine Learning / Deep Learning project to classify images of 
 ## Files Included
 - Assignment - Image Classification
 - Solution - CNN Image Classification
-- Data/ (CSV files)
+- Data/ (CSV files) - https://drive.google.com/drive/folders/1waa645w2GNjUM-2Ag5VITUGpqHFZi8BH?usp=sharing
 
 ## Tools Used
 - Python
